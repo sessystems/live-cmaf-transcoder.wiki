@@ -13,7 +13,7 @@ This name may appear in logs or dashboards to help distinguish between multiple 
 
 ---
 
-## 🌐 Input URL
+## Input URL
 
 The URL of the live input stream.  
 
@@ -57,8 +57,57 @@ Specify the SRT connection mode:
 - **Listener** – Waits for a remote caller to connect.
 - **Rendezvous** – Both peers initiate the connection (used for NAT traversal).
 
-### ⏱️ Connection Timeout
+### Connection Timeout
 
 Define the timeout duration (in milliseconds) for establishing the SRT connection.
+
+---
+
+# Video Adaptation Sets Configuration
+
+This section explains how to configure **Video Adaptation Sets**, which define the various video qualities (resolutions, bitrates, etc.) made available in the DASH/HLS output.
+
+![Video Adaptation Set Configuration](https://raw.githubusercontent.com/sessystems/live-cmaf-transcoder/main/docs/images/config_video_adaptation_sets.png)
+
+You can create **multiple Video Adaptation Sets** by clicking the **`+` button**.  
+Each set can include one or more video representations encoded at different qualities.
+
+---
+
+## Video Adaptation Set
+
+Each Video Adaptation Set groups multiple video representations encoded using the same settings (codec, frame rate, aspect ratio).
+
+---
+
+### Video Encoder
+
+Select the video codec to be used for encoding all representations in this adaptation set.  
+
+**Supported codecs:**
+- `H.264`
+- `HEVC (H.265)`
+
+Choose the codec that best fits your device compatibility and performance requirements.
+
+---
+
+### Frame Rate
+
+Specify the number of frames per second (fps) to be encoded.
+
+- This should match the **actual frame rate** of your input stream.
+- Mismatched frame rates may result in **dropped or repeated frames**, which can impact video smoothness.
+
+---
+
+### Aspect Ratio
+
+Choose the aspect ratio for the video output.
+
+**Options:**
+- **Default** – Use the aspect ratio of the input stream.
+- **16:9** – Widescreen (common for HD content).
+- **4:3** – Often used for older TV content.
 
 ---
