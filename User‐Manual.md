@@ -210,7 +210,7 @@ This section describes how to configure the encoding of an audio representation.
 
 ---
 
-## Audio Encoder
+## Encoder
 
 Select the codec to be used for encoding the audio track.
 
@@ -220,7 +220,7 @@ Select the codec to be used for encoding the audio track.
 
 ---
 
-## Audio Profile
+## Profile
 
 Choose the **audio profile** for your track.
 
@@ -231,7 +231,7 @@ Choose the **audio profile** for your track.
 
 ---
 
-## Audio Bitrate
+## Bitrate
 
 Specify the **bitrate** for the audio track. 
 
