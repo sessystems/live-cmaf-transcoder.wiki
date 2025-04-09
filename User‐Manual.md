@@ -111,3 +111,94 @@ Choose the aspect ratio for the video output.
 - **4:3** – Often used for older TV content.
 
 ---
+
+## Video Representation
+
+A **Video Adaptation Set** can include multiple representations, each representing a different quality or resolution of the video stream.
+
+![Video Representation](https://raw.githubusercontent.com/sessystems/live-cmaf-transcoder/main/docs/images/config_video_representation.png)
+
+To add a new representation, click the **`+` button**. A popup will prompt you to select a template for automatic configuration of Full HD, HD, or SD representations with pre-defined parameters.
+
+---
+
+### Resolution
+
+The resolution of the video in pixels (width x height).
+
+Choose the resolution that best fits your target device or platform.
+
+---
+
+### Bitrate
+
+The **average target bitrate** for the video representation.
+
+Set this value according to your desired quality and streaming requirements. Higher bitrates typically result in better video quality but require more bandwidth.
+
+---
+
+### Max Bitrate
+
+The **maximum bitrate** for the video representation.
+
+- This allows for **variable bitrate encoding**.
+- Set this equal to the **Bitrate** for **constant bitrate encoding**.
+- **Max Bitrate** should be greater than or equal to the **Bitrate**.
+
+---
+
+### Preset (Software acceleration only)
+
+This option is available only when **software acceleration** is selected.
+
+- **Fast** – Prioritizes fast encoding with lower CPU usage, but results in lower video quality.
+- **Slow** – Prioritizes higher video quality with more CPU usage, but results in slower encoding.
+
+---
+
+### Profile
+
+Choose the video profile for the encoding:
+
+- **Main** – Standard video profile, suitable for most applications.
+- **High** – Higher video profile, providing better video quality and efficiency.
+
+---
+
+### Text Insertion (Optional)
+
+Enable **Text Insertion** to overlay text onto the video representation.
+
+#### Text
+
+Enter the text you want to display on the video.  
+The following templates are supported for dynamic text:
+
+- `%{localtime\: %X}` – Displays the **current time** when the frame is encoded.
+- `%{pts\: hms}` – Displays the **Presentation Timestamp (PTS)** of the frame.
+
+#### Font Size
+
+Specify the size of the text in the video representation.
+
+#### Font Color
+
+Choose the color of the text.
+
+#### Text Position
+
+Set the position of the text within the video frame.
+
+- **Vertical Position:**
+  - **Top** – Position the text at the top of the frame.
+  - **Middle** – Position the text in the center of the frame.
+  - **Bottom** – Position the text at the bottom of the frame.
+
+- **Horizontal Position:**
+  - **Left** – Position the text on the left side of the frame.
+  - **Right** – Position the text on the right side of the frame.
+  - **Center** – Position the text in the center of the frame.
+
+---
+
