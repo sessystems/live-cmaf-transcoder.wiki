@@ -259,6 +259,9 @@ Select the **role** of the audio track. This defines its primary purpose in the 
 
 This section explains how to configure the **MPEG-DASH** and **HLS** manifests for your transcoded streams.
 
+![Input Stream Configuration](https://raw.githubusercontent.com/sessystems/live-cmaf-transcoder/main/docs/images/config_output.png)
+
+
 ---
 
 ## Type of MPD
