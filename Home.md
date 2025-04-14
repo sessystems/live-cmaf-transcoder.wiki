@@ -1,4 +1,6 @@
-# User-Manual - Transcoder Configuration
+# User-Manual
+
+## Transcoder Configuration
 
 To create a new transcoder, click the following button:
 
@@ -11,13 +13,13 @@ Once you've done that, follow the guides below to configure each part of the tra
 - [Audio Configuration](https://github.com/sessystems/live-cmaf-transcoder/wiki/Audio-Configuration)
 - [Output Configuration](https://github.com/sessystems/live-cmaf-transcoder/wiki/Output-Configuration)
 
-## Enabling and Editing Your Transcoder
+### Enabling and Editing Your Transcoder
 
 After creating a new transcoder, it is **not** enabled by default. To start it, click the **Enabled** button.
 
 You can edit a configuration at any time by clicking on the name of the transcoder on the main page.
 
-## Status
+### Status
 
 The status indicator shows the current state of the transcoder. It should appear **green** when the transcoder is up and running.
 
@@ -28,7 +30,6 @@ The possible statuses are:
 ![Running](https://raw.githubusercontent.com/sessystems/live-cmaf-transcoder/main/docs/images/status_running.png) **Running** – The transcoder is currently running.  
 ![Error](https://raw.githubusercontent.com/sessystems/live-cmaf-transcoder/main/docs/images/status_error.png) **Error** – The transcoder has encountered an error and is no longer functional.  
 
-
-# Monitoring
+## Monitoring
 
 ![New Configuration](https://raw.githubusercontent.com/sessystems/live-cmaf-transcoder/main/docs/images/overview_monitor.png)
