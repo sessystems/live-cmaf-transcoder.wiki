@@ -32,4 +32,8 @@ The possible statuses are:
 
 ## Monitoring
 
+You can access the monitoring page of a transcoder by clicking the following button:
+
 ![New Configuration](https://raw.githubusercontent.com/sessystems/live-cmaf-transcoder/main/docs/images/overview_monitor.png)
+
+For more information, open the [Monitoring](https://github.com/sessystems/live-cmaf-transcoder/wiki/Monitoring) page.
