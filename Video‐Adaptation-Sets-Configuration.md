@@ -1,5 +1,3 @@
-# Video Adaptation Sets Configuration
-
 This section explains how to configure **Video Adaptation Sets**, which define the various video qualities (resolutions, bitrates, etc.) made available in the DASH/HLS output.
 
 ![Video Adaptation Set Configuration](https://raw.githubusercontent.com/sessystems/live-cmaf-transcoder/main/docs/images/config_video_adaptation_sets.png)
@@ -9,13 +7,13 @@ Each set can include one or more video representations encoded at different qual
 
 ---
 
-## Video Adaptation Set
+# Video Adaptation Set
 
 Each Video Adaptation Set groups multiple video representations encoded using the same settings (codec, frame rate, aspect ratio).
 
 ---
 
-### Video Encoder
+## Video Encoder
 
 Select the video codec to be used for encoding all representations in this adaptation set.  
 
@@ -27,7 +25,7 @@ Choose the codec that best fits your device compatibility and performance requir
 
 ---
 
-### Frame Rate
+## Frame Rate
 
 Specify the number of frames per second (fps) to be encoded.
 
@@ -36,7 +34,7 @@ Specify the number of frames per second (fps) to be encoded.
 
 ---
 
-### Aspect Ratio
+## Aspect Ratio
 
 Choose the aspect ratio for the video output.
 
@@ -47,7 +45,7 @@ Choose the aspect ratio for the video output.
 
 ---
 
-## Video Representation
+# Video Representation
 
 A **Video Adaptation Set** can include multiple representations, each representing a different quality or resolution of the video stream.
 
@@ -57,7 +55,7 @@ To add a new representation, click the **`+` button**. A popup will prompt you t
 
 ---
 
-### Resolution
+## Resolution
 
 The resolution of the video in pixels (width x height).
 
@@ -65,7 +63,7 @@ Choose the resolution that best fits your target device or platform.
 
 ---
 
-### Bitrate
+## Bitrate
 
 The **average target bitrate** for the video representation.
 
@@ -73,7 +71,7 @@ Set this value according to your desired quality and streaming requirements. Hig
 
 ---
 
-### Max Bitrate
+## Max Bitrate
 
 The **maximum bitrate** for the video representation.
 
@@ -83,7 +81,7 @@ The **maximum bitrate** for the video representation.
 
 ---
 
-### Preset (Software acceleration only)
+## Preset (Software acceleration only)
 
 This option is available only when **software acceleration** is selected.
 
@@ -92,7 +90,7 @@ This option is available only when **software acceleration** is selected.
 
 ---
 
-### Profile
+## Profile
 
 Choose the video profile for the encoding:
 
@@ -101,11 +99,11 @@ Choose the video profile for the encoding:
 
 ---
 
-### Text Insertion (Optional)
+## Text Insertion (Optional)
 
 Enable **Text Insertion** to overlay text onto the video representation.
 
-#### Text
+### Text
 
 Enter the text you want to display on the video.  
 The following templates are supported for dynamic text:
@@ -113,15 +111,15 @@ The following templates are supported for dynamic text:
 - `%{localtime\: %X}` – Displays the **current time** when the frame is encoded.
 - `%{pts\: hms}` – Displays the **Presentation Timestamp (PTS)** of the frame.
 
-#### Font Size
+### Font Size
 
 Specify the size of the text in the video representation.
 
-#### Font Color
+### Font Color
 
 Choose the color of the text.
 
-#### Text Position
+### Text Position
 
 Set the position of the text within the video frame.
 
