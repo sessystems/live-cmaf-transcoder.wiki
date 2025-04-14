@@ -1,19 +1,17 @@
-# Input Stream Configuration
-
 This section explains how to configure the input stream that will be re-encoded into DASH or HLS output formats.
 
 ![Input Stream Configuration](https://raw.githubusercontent.com/sessystems/live-cmaf-transcoder/main/docs/images/config_input_stream.png)
 
 ---
 
-## Stream Name
+# Stream Name
 
 A human-readable name used to identify your transcode instance.  
 This name may appear in logs or dashboards to help distinguish between multiple streams.
 
 ---
 
-## Input URL
+# Input URL
 
 The URL of the live input stream.  
 
@@ -28,13 +26,13 @@ The URL of the live input stream.
 
 ---
 
-## Deinterlace
+# Deinterlace
 
 Enable this option only if your input stream is **interlaced**.  
 
 ---
 
-## 🚀 Acceleration
+# 🚀 Acceleration
 
 Select the **GPU device** to use for hardware-accelerated transcoding.
 The drop down list shows all supported GPU detected on the machine for transcoding
@@ -45,11 +43,11 @@ The drop down list shows all supported GPU detected on the machine for transcodi
 
 ---
 
-## SRT Options
+# SRT Options
 
 These settings are only applicable if the input stream uses the **SRT protocol**.
 
-### Mode
+## Mode
 
 Specify the SRT connection mode:
 
@@ -57,7 +55,7 @@ Specify the SRT connection mode:
 - **Listener** – Waits for a remote caller to connect.
 - **Rendezvous** – Both peers initiate the connection (used for NAT traversal).
 
-### Connection Timeout
+## Connection Timeout
 
 Define the timeout duration (in milliseconds) for establishing the SRT connection.
 
