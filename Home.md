@@ -1,4 +1,4 @@
-# User-Manual
+# User-Manual - Transcoder Configuration
 
 To create a new transcoder, click the following button:
 
