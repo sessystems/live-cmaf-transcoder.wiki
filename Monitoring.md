@@ -7,7 +7,7 @@ Once the transcoder is up and running,aA video preview of the MPEG-DASH and HLS 
 The video player includes controls to:
 
 - **Play/Pause** the stream
-- **Select the representation quality** to view different bitrate renditions
+- **Select the representation quality**
 
 
 # Logs
