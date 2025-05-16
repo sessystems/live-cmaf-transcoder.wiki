@@ -59,4 +59,8 @@ Specify the SRT connection mode:
 
 Define the timeout duration (in milliseconds) for establishing the SRT connection.
 
+## Latency
+
+Sets the latency buffer (in milliseconds). This delay helps absorb jitter and allows time for packet retransmissions to arrive, improving playback quality under unstable network conditions.
+
 ---
